@@ -1,23 +1,37 @@
-Welcome to the project-rise wiki!
+Welcome to the Lets Hang Out Wiki!
+Overview
 
-Our app aims to simplify the process of scheduling hangouts with friends by allowing users to share and designate times to meet. As of the conclusion of our first development sprint, we are excited to share our progress and the functionalities we've implemented.
+"Lets Hang Out" is a web application developed by Team RISE designed to simplify the process of scheduling meetings and hangouts among friends. By integrating a user-friendly calendar, our application helps users identify mutual free times and plan their social gatherings efficiently.
+Development Status
 
-Completed Features :
+As of the end of our fourth development sprint, here are the functionalities we have implemented and our plans for future features.
+Completed Features
+1. User Account Management
 
-1. User Login
+Functionalities:
 
-We have successfully implemented a user login system. This feature allows users to create an account and log in to access the app. The login system is designed to provide a secure and personalized experience for each user.
+    User Registration: Users can sign up by providing their email, a chosen username, and a password. The registration form validates the input before submission to ensure data integrity.
+    User Login: Authentication is handled securely. Users can log into their accounts using their credentials. The system verifies these details to grant access, ensuring a secure and personalized user experience.
+    Security: All passwords are encrypted using modern cryptographic methods to safeguard user data.
 
-Key Components:
-     - User Registration: New users can sign up by providing their email, a username, and a password.
-     - Authentication: Users can log in using their credentials. Our system verifies these details before granting access to the app.
-     - Security: Passwords are encrypted to ensure user data is kept secure.
+2. Calendar Integration
 
-2. Calendar and Daily Event Creation
+Functionalities:
 
-The core of our app is the calendar feature, which now allows users to create events on a daily basis.
+    Calendar Display: Utilizing the capabilities of fullcalendar.js, the app displays a personal calendar for each user. Currently, this feature supports viewing the calendar in one mode (monthly) but does not yet support event creation.
 
-Key Components:
+Upcoming Features
+1. Event Management
 
-     - Event Creation: Users can add new events by selecting a date and entering details such as the event name, location, and start/end times.
-     - Personal Calendar View: Each user has a personal calendar where their events are displayed. This calendar supports daily, weekly, and monthly          views.
+Planned Functionalities:
+
+    Event Creation: Users will be able to add new events directly through the calendar interface by selecting a date and entering details such as the event's name, location, and start/end times.
+    Event Editing and Deletion: Users will have the capability to modify or remove events from their calendar.
+    Notifications: Implement alerts and reminders for upcoming events to enhance user engagement and ensure they don't miss planned activities.
+
+Technology Stack
+
+    Backend: Python with Flask
+    Frontend: JavaScript, utilizing fullcalendar.js for calendar functionalities
+    Database: (Specify the database technology if already decided, e.g., MySQL, MongoDB)
+    Security: Implementations for secure password handling and user session management
