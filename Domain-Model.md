@@ -1,0 +1,1 @@
+This page must display a [domain model](https://www.cs.nmsu.edu/~jcook/posts/domain-modeling/) as a UML class diagram, and then have some explanatory text about the problem domain for your system. See the link above for more info. This is not a class diagram of your program.
