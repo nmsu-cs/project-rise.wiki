@@ -8,8 +8,6 @@
 ## Welcome to the Lets Hang Out Wiki!
 
 
-## Overview
-
 "Lets Hang Out" is a web application developed by Team RISE designed to simplify the process of scheduling meetings and hangouts among friends. By integrating a user-friendly calendar, our application helps users identify mutual free times and plan their social gatherings efficiently.
 Development Status
 
@@ -30,10 +28,9 @@ Security: All passwords are encrypted using modern cryptographic methods to safe
 
 Calendar Display: Utilizing the capabilities of fullcalendar.js, the app displays a personal calendar for each user. Currently, this feature supports viewing the calendar in one mode (monthly) but does not yet support event creation.
 
-## Upcoming Features
-### Event Management
 
-## Planned Functionalities:
+
+## Planned Functionalities/Upcoming Features:
 
 Event Creation: Users will be able to add new events directly through the calendar interface by selecting a date and entering details such as the event's name, location, and start/end times.
 Event Editing and Deletion: Users will have the capability to modify or remove events from their calendar.
