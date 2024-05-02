@@ -26,7 +26,7 @@ As a user, I want a quick polling feature to vote on preferred activities.
 
 **Acceptance Test:** Given a user creating a poll, when adding options for activities and voting, then the system should accurately record and display the poll results, facilitating efficient decision-making among group members.
 
-** Randomized Event Picker:**
+**Randomized Event Picker:**
 As a user, I want a randomized event picker for spontaneous planning.
 
 **Elaboration:** Implementing a feature that randomly selects an event or activity from a predefined list for spontaneous planning. The randomized event picker should provide users with a quick and fun way to decide on activities without extensive planning.
