@@ -7,6 +7,7 @@ Sprint Scrum Master: Ryan
 
 Sprint Velocity: 0 Story Points
 
+
 Sprint Goals: 
 > The goals for this sprint were to initialized the project setup, figure out the database design and basic user authentication.
 
@@ -18,14 +19,13 @@ Sprint Reflection:
 
 Sprint Date:
 - Sprint 2 (March 22nd - April 4rd)
-Sprint Goals:
-> The goal for this sprint is starting schedule input and management functionalities.
 
 Sprint Scrum Master: Sofia
 
 Sprint Velocity: 0.5 points
 
-Sprint Goals: the planned work accomplishment for this sprint; include a description of what will be demonstrated in the working software increment.
+Sprint Goals: 
+> The goal for this sprint is starting schedule input and management functionalities.
 
 Team Performance:
 >  Everyone was working at 25%. We all contributed on finding the errors in the code we were producing.
