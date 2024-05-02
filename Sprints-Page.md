@@ -1,7 +1,7 @@
 ### This page is the details of our sprints over the course of our project
 
 Sprint Date: 
-> - Sprint 1 (March 7th - March 21th)
+ - Sprint 1 (March 7th - March 21th)
 
 Sprint Scrum Master: Ryan
 
