@@ -2,12 +2,13 @@ Sprints must be documented on this page, and this page must be updated at the en
 
 Sprint date: 
 > - Sprint 1 (March 7th - March 21th)
-Sprint Goals: 
-> The goals for this sprint were to initialized the project setup, figure out the database design and basic user authentication.
 
 Sprint Scrum Master: Ryan
 
 Sprint Velocity: 0 Story Points
+
+Sprint Goals: 
+> The goals for this sprint were to initialized the project setup, figure out the database design and basic user authentication.
 
 Team Performance:
 > Ryan started to initialize the project setup from his knowledge in web development. Sofia, Emalyn and Isaiah started to learn the language he was implementing in our project. Everyone besides Ryan gave 20% while Ryan gave 40%.
@@ -23,7 +24,7 @@ Sprint Scrum Master: Sofia
 
 Sprint Velocity: 0.5 points
 
-Sprint goals: the planned work accomplishment for this sprint; include a description of what will be demonstrated in the working software increment.
+Sprint Goals: the planned work accomplishment for this sprint; include a description of what will be demonstrated in the working software increment.
 Team Performance:
 >  Everyone was working at 25%. We all contributed on finding the errors in the code we were producing.
 
