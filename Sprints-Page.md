@@ -12,6 +12,7 @@ Sprint Goals:
 
 Team Performance:
 > Ryan started to initialize the project setup from his knowledge in web development. Sofia, Emalyn and Isaiah started to learn the language he was implementing in our project. Everyone besides Ryan gave 20% while Ryan gave 40%.
+
 Sprint Reflection:
 > Making the original website set up went well before we had to start user authentication went well. There was some trouble and errors when we inserted the code for user authentication. I think us starting out had trouble using our lab time in an efficient matter so we did not have to work as much as we did outside of lab.
 
@@ -25,6 +26,7 @@ Sprint Scrum Master: Sofia
 Sprint Velocity: 0.5 points
 
 Sprint Goals: the planned work accomplishment for this sprint; include a description of what will be demonstrated in the working software increment.
+
 Team Performance:
 >  Everyone was working at 25%. We all contributed on finding the errors in the code we were producing.
 
