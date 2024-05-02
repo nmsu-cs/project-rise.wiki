@@ -1,6 +1,6 @@
-Sprints must be documented on this page, and this page must be updated at the end (beginning) of each (next) sprint. Each sprint must have the following documentation:
+### This page is the details of our sprints over the course of our project
 
-Sprint date: 
+Sprint Date: 
 > - Sprint 1 (March 7th - March 21th)
 
 Sprint Scrum Master: Ryan
@@ -36,17 +36,17 @@ Sprint Reflection:
 Sprint Date:
 - Sprint 3 (April 5th - April 18th)
 
-Sprint scrum master: Isaiah
+Sprint Scrum Master: Isaiah
 
-Sprint velocity: 2.5
+Sprint Velocity: 2.5
 
 Sprint Goals:
 > Add calendar functionalities and possibly start adding the groupings and other features
 
-Team performance: 
+Team Performance: 
 > Ryan, Emalyn, Sofia did calendar functionalities while Isaiah started working on the groups. Ryan, Sofia, Isaiah gave 27% while Emalyn gave 19%.
 
-Sprint reflection: 
+Sprint Reflection: 
 > What went well is we got a lot done in this sprint and was very productive. The only thing we did not take into account was scheduling because Emalyn got sick for a few days and midterms were around this time too.
 
 Sprint Date:
