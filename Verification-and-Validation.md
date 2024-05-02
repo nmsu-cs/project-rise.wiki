@@ -1,5 +1,7 @@
-Your wiki must have this page to explain how you performed verification and validation activities. Mostly this will involve explaining your testing activities. Recall that verification is the idea of internal function working as intended (“Did we build the product right?”), while validation is the idea of whether the product actually meets the customer’s needs (“Did we build the right product?”).
+## This page will explain how we did our testing for our project
 
-It would be great to refer to using JUnit on some parts of your product; if you do, explain what parts, and be sure your JUnit tests are part of your project repository (not the wiki repository). You can embed screenshots in this page if you want, of JUnit tests running.
+**Verification:**
+> We as a group made the product right. It is capable of many functionalities to help people not only decide what to do when planning events but also allow other members of their group to vote on which idea they like better. Most of it works as intended the only thing that doesn't not fully worked as planned but got started on was creating groups so the capabilities would be useful.
 
-It would also be great to show some JaCoCo code coverage analysis results; this is actually easier than JUnit because you don’t need to actually create any tests. If you do this, you can commit your final JaCoCo html report into your project repository, and you can embed screenshots into this page.
+**Validation:**
+> We as a group made the right product. It does meets the customers needs to a point if we did have everything fully functional then it would meet more needs of the customers and could be used for a variety of purposes.
